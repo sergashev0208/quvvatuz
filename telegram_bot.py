@@ -1,5 +1,6 @@
 """QuvvatUZ Telegram bot. Long polling; location is kept only in memory for 30 minutes."""
 import json
+import fcntl
 import math
 import os
 from pathlib import Path
@@ -137,6 +138,12 @@ class Bot:
 
 def main():
     load_env()
+    runtime=ROOT/'.runtime';runtime.mkdir(exist_ok=True)
+    lock=(runtime/'telegram_bot.lock').open('w')
+    try:
+        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    except BlockingIOError:
+        raise SystemExit('QuvvatUZ bot allaqachon ishlamoqda.')
     api = TelegramAPI(os.environ.get('TELEGRAM_BOT_TOKEN', ''))
     me = api.call('getMe')
     if api.call('getWebhookInfo').get('url'):
