@@ -49,7 +49,7 @@ class TelegramAPI:
         # Token is not passed as a process argument and is never printed.
         config = 'url = ' + json.dumps(f'https://api.telegram.org/bot{self.token}/{method}') + '\n'
         config += 'header = "Content-Type: application/json"\nrequest = "POST"\n'
-        config += 'data = ' + json.dumps(json.dumps(payload or {}, ensure_ascii=False)) + '\n'
+        config += 'data = ' + json.dumps(json.dumps(payload or {}, ensure_ascii=False), ensure_ascii=False) + '\n'
         result = subprocess.run(['curl', '--silent', '--show-error', '--max-time', '40', '--config', '-'],
                                 input=config, text=True, capture_output=True)
         if result.returncode:
