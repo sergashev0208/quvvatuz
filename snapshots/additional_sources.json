@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ocm:459383",
+    "operator": "noma'lum",
+    "name": "Fergana — Rishtan (OCM)",
+    "address": "Rishtan, Farg‘ona, 151300",
+    "lat": 40.35502554325299,
+    "lon": 71.2915338612903,
+    "region": "Fergana Region",
+    "source_ids": [
+      "ocm:459383"
+    ],
+    "records": 1,
+    "observations": [
+      {
+        "observation_id": "ocm:459383",
+        "source": "Open Charge Map Contributors · CC BY 4.0",
+        "source_url": "https://openchargemap.org/poi/details/459383",
+        "fetched_at": null,
+        "checked_date": "2026-11-11",
+        "power_kw": null,
+        "connectors": [],
+        "notes": [
+          "Yaqinda tasdiqlanmagan. Operator va ulagich turi noma’lum.",
+          "Manbadagi eski narx: 1 dollar for 6 kilowatts — birlik noaniq, amaldagi tarif sifatida ishlatilmaydi."
+        ]
+      }
+    ],
+    "quality_note": "Open Charge Map: yaqinda tasdiqlanmagan; boshqa manba bilan takror bo‘lishi mumkin."
+  }
+]

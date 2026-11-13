@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+map_national.html
+map_previous.html
+map.html
+backups/
+*.log
+.runtime/

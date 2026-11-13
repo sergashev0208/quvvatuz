@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-11-11T15:22:36.069237+05:00",
+  "coverage_complete": false,
+  "raw_observations": 1955,
+  "accepted_observations": 1902,
+  "approximate_sites": 1394,
+  "excluded_observations": 53,
+  "excluded_reasons": {
+    "source_quality_flag": 1,
+    "not_active_at_source_fetch": 44,
+    "missing_coordinates": 8
+  },
+  "by_operator": {
+    "energo": 113,
+    "kwatt": 109,
+    "megawatt": 136,
+    "pulseev": 16,
+    "quwatt": 4,
+    "spectre": 435,
+    "yashil": 15,
+    "tokbor": 240,
+    "noma'lum": 156,
+    "mustang": 22,
+    "trianon": 44,
+    "telecom": 15,
+    "voltauto": 27,
+    "urbanpower": 3,
+    "nd": 10,
+    "zty": 5,
+    "beon": 8,
+    "protok": 5,
+    "greente": 18,
+    "ebb": 7,
+    "apollix": 4,
+    "amppal": 1,
+    "uenergy": 1
+  },
+  "by_region": {
+    "Andijan Region": 61,
+    "Namangan Region": 35,
+    "Fergana Region": 113,
+    "Republic of Karakalpakstan": 22,
+    "Xorazm Region": 6,
+    "Navoiy Region": 29,
+    "Surxondaryo Region": 17,
+    "Samarqand Region": 89,
+    "Tashkent Region": 162,
+    "Sirdaryo Region": 33,
+    "Jizzakh Region": 53,
+    "Bukhara Region": 65,
+    "Qashqadaryo Region": 47,
+    "Tashkent": 662
+  },
+  "outside_old_tashkent_bbox": 661,
+  "notes": [
+    "Barcha stansiyalar topilgani tasdiqlanmagan. Qidiruv natijalari to‘liq inventar emas.",
+    "30 metr ichidagi bir operator yozuvlari taxminiy joyga birlashtirildi; asl kuzatuvlar saqlandi.",
+    "Turli operatorlar va noma’lum operatorlar masofa bilangina birlashtirilmaydi.",
+    "Narx/holat faqat manba tekshirilgan vaqtga tegishli; hozirgi jonli holat deb ko‘rsatilmaydi.",
+    "Chegara geoBoundaries UZB ADM0/ADM1 (2017); chegaraga yaqin chiqarilgan nuqtalarni tekshirish kerak.",
+    "OSM Overpass yuklanmadi; OSM stansiyalari bu bazaga qo‘shilmagan."
+  ],
+  "attribution": "geoBoundaries (https://www.geoboundaries.org), OSM boundary data ODbL; Yandex Maps and linked operator sources.",
+  "collection_state": {
+    "queue": [
+      [
+        "Ташкент",
+        100
+      ],
+      [
+        "bbox:0",
+        0
+      ],
+      [
+        "bbox:1",
+        0
+      ],
+      [
+        "bbox:2",
+        0
+      ],
+      [
+        "bbox:3",
+        0
+      ],
+      [
+        "bbox:4",
+        0
+      ],
+      [
+        "bbox:5",
+        0
+      ],
+      [
+        "bbox:6",
+        0
+      ],
+      [
+        "bbox:7",
+        0
+      ],
+      [
+        "bbox:8",
+        0
+      ],
+      [
+        "bbox:9",
+        0
+      ],
+      [
+        "bbox:10",
+        0
+      ],
+      [
+        "bbox:11",
+        0
+      ],
+      [
+        "bbox:12",
+        0
+      ],
+      [
+        "bbox:13",
+        0
+      ]
+    ],
+    "requests_by_day": {
+      "2026-11-11": 20
+    },
+    "completed_queries": [
+      "Республика Каракалпакстан",
+      "Хорезмская область",
+      "Навоийская область",
+      "Кашкадарьинская область",
+      "Сурхандарьинская область",
+      "Джизакская область",
+      "Сырдарьинская область",
+      "Наманганская область",
+      "Бухарская область",
+      "Самаркандская область",
+      "Андижанская область",
+      "Ферганская область",
+      "Ташкентская область"
+    ],
+    "coverage_complete": false,
+    "bbox_pass_scheduled": true
+  }
+}

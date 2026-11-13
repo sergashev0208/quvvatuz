@@ -1,0 +1,8 @@
+.git
+.env
+.env.*
+__pycache__
+*.log
+map_national.html
+map_previous.html
+backups
