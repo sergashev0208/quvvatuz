@@ -80,6 +80,10 @@ class Bot:
         return self.api.call('sendMessage', body)
 
     def menu(self, chat):
+        if self.public_url:
+            self.send(chat, 'QuvvatUZ — zaryadlash stansiyalari xaritasi ⚡', {'remove_keyboard': True})
+            self.send(chat, 'Xaritani oching va yaqin stansiyalarni toping:', {'inline_keyboard': [[{'text': '🗺 Xaritani ochish', 'web_app': {'url': self.public_url}}]]})
+            return
         keyboard = [[{'text': '📍 Joylashuvimni yuborish', 'request_location': True}], [{'text': '📏 Radius'}, {'text': 'ℹ️ Yordam'}]]
         self.send(chat, 'QuvvatUZ ga xush kelibsiz! ⚡\nYaqin zaryadlash stansiyalarini topish uchun joylashuvingizni yuboring.\nBoshlang‘ich radius: 1 km.\nJoylashuv qidiruv uchun vaqtincha ishlatiladi va diskka saqlanmaydi.',
                   {'keyboard': keyboard, 'resize_keyboard': True})

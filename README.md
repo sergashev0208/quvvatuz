@@ -22,7 +22,7 @@ python3 make_national_map.py
 python3 start_map.py
 ```
 
-Mahalliy manzil: http://localhost:8765/map_national.html. Yandex kabinetida HTTP Referer `localhost` bo‘lishi kerak. Yandex API kalitining mavjudligi uning faollashganini kafolatlamaydi; oxirgi tekshiruvda API 403 qaytargan.
+Mahalliy manzil: http://localhost:8765/map_national.html. Yandex kabinetida HTTP Referer `localhost` bo‘lishi kerak. Yandex kaliti faollashgan; 2026-11-14 tekshiruvida localhost uchun HTTP 200 qaytdi.
 
 Telegram ichida xarita tugmasi uchun xaritani HTTPS hostingga joylashtirib `PUBLIC_MAP_URL` ni sozlash kerak. `localhost` boshqa foydalanuvchilarga ishlamaydi. Ommaviy domen Yandex kalitining ruxsatlariga ham qo‘shiladi.
 
@@ -37,3 +37,11 @@ python3 -m unittest test_telegram_bot test_live_data test_national
 Baza to‘liq qamrov kafolati emas. Statik va operator kuzatuvlari birlashtiriladi; eskirgan holatlar jonli holat sifatida ko‘rsatilmaydi. Bot amaldagi tarif yoki bo‘shlikni taxmin qilmaydi. Manba tafsilotlari `README_NATIONAL.md`, `README_LIVE.md` va snapshotlarda bor; bu eski texnik hujjatlarda ayrim avvalgi UI elementlari tasvirlangan.
 
 `.env`, bot tokeni va kalit kiritilgan yaratilgan HTML fayllar Git’ga qo‘shilmaydi. `map_template.html` kalitsiz shablondir. Loyiha kodining ochiq litsenziyasi hozircha belgilanmagan; manba ma’lumotlarining huquqlari ularning egalariga tegishli.
+
+## Telegram Mini App
+
+Bot: https://t.me/QuvvatUZMapBot
+
+Ommaviy xarita: https://quvvatuz-map.fruitysouffle4.chatgpt.site
+
+Telegram menyusidagi **Xaritani ochish** Mini App’ni ochadi. Xarita Sites hostingida turadi va mahalliy kompyuterga bog‘liq emas. `/start` javobi uchun mahalliy bot worker ishlashi kerak. Hostingdagi 1405 yozuv statik nusxa; operatorlarning jonli API yangilanishi hostingga ulanmagan. Yandex ishlamasa, avvalgi xaritaga o‘tish havolasi mavjud.
